@@ -1,5 +1,24 @@
 [
   {
+    "id": "prop-firm-traders-forex-alpha-hub-telegram-23",
+    "title": "Prop Traders & Challenge Verification",
+    "platform": "Telegram",
+    "category": "Telegram",
+    "memberCount": "42,000+ members",
+    "description": "Real-time chart setups, key price levels, risk parameters, and morning watchlist alerts.",
+    "joinUrl": "https://t.me/proptraders",
+    "tags": [
+      "telegram",
+      "daytrading",
+      "chart-setups",
+      "alerts"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": "prop-firm-traders-forex-alpha-hub-discord-22",
     "title": "Day Trading Live Setups & Signals",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-22"
   },
   {
@@ -739,24 +758,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "prop-firm-traders-forex-alpha-hub-telegram-23",
-    "title": "Prop Traders & Challenge Verification",
-    "platform": "Telegram",
-    "category": "Telegram",
-    "memberCount": "42,000+ members",
-    "description": "Real-time chart setups, key price levels, risk parameters, and morning watchlist alerts.",
-    "joinUrl": "https://t.me/proptraders",
-    "tags": [
-      "telegram",
-      "daytrading",
-      "chart-setups",
-      "alerts"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "prop-firm-traders-forex-alpha-hub-telegram-24",
