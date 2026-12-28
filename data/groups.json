@@ -1,5 +1,24 @@
 [
   {
+    "id": "prop-firm-traders-forex-alpha-hub-telegram-24",
+    "title": "Forex Technical Analysis & Key Levels",
+    "platform": "Telegram",
+    "category": "Telegram",
+    "memberCount": "28,000+ members",
+    "description": "Daily updates on prop firm rules, discount promo codes, pass rates, and payout verification receipts.",
+    "joinUrl": "https://t.me/forextrading",
+    "tags": [
+      "telegram",
+      "prop-firms",
+      "payouts",
+      "rules"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "prop-firm-traders-forex-alpha-hub-telegram-23",
     "title": "Prop Traders & Challenge Verification",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -758,24 +777,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "prop-firm-traders-forex-alpha-hub-telegram-24",
-    "title": "Forex Technical Analysis & Key Levels",
-    "platform": "Telegram",
-    "category": "Telegram",
-    "memberCount": "28,000+ members",
-    "description": "Daily updates on prop firm rules, discount promo codes, pass rates, and payout verification receipts.",
-    "joinUrl": "https://t.me/forextrading",
-    "tags": [
-      "telegram",
-      "prop-firms",
-      "payouts",
-      "rules"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "prop-firm-traders-forex-alpha-hub-telegram-25",
