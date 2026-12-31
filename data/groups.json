@@ -1,5 +1,24 @@
 [
   {
+    "id": "prop-firm-traders-forex-alpha-hub-telegram-26",
+    "title": "Stock Market Movers & Watchlists",
+    "platform": "Telegram",
+    "category": "Telegram",
+    "memberCount": "85,000+ members",
+    "description": "Top community published charts, script releases, algorithmic backtests, and indicator updates.",
+    "joinUrl": "https://t.me/stockmarket",
+    "tags": [
+      "telegram",
+      "tradingview",
+      "charts",
+      "backtests"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "prop-firm-traders-forex-alpha-hub-telegram-25",
     "title": "TradingView Official Idea Stream",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -796,24 +815,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "prop-firm-traders-forex-alpha-hub-telegram-26",
-    "title": "Stock Market Movers & Watchlists",
-    "platform": "Telegram",
-    "category": "Telegram",
-    "memberCount": "85,000+ members",
-    "description": "Top community published charts, script releases, algorithmic backtests, and indicator updates.",
-    "joinUrl": "https://t.me/stockmarket",
-    "tags": [
-      "telegram",
-      "tradingview",
-      "charts",
-      "backtests"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "prop-firm-traders-forex-alpha-hub-telegram-27",
