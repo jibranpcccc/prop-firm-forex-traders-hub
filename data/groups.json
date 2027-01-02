@@ -1,5 +1,24 @@
 [
   {
+    "id": "prop-firm-traders-forex-alpha-hub-telegram-27",
+    "title": "Global Macro & Alpha Intelligence",
+    "platform": "Telegram",
+    "category": "Telegram",
+    "memberCount": "55,000+ members",
+    "description": "Pre-market gappers, earnings calendars, upgrade/downgrade tickers, and volume alerts.",
+    "joinUrl": "https://t.me/investing",
+    "tags": [
+      "telegram",
+      "pre-market",
+      "watchlists",
+      "movers"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "prop-firm-traders-forex-alpha-hub-telegram-26",
     "title": "Stock Market Movers & Watchlists",
     "platform": "Telegram",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -815,24 +834,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "prop-firm-traders-forex-alpha-hub-telegram-27",
-    "title": "Global Macro & Alpha Intelligence",
-    "platform": "Telegram",
-    "category": "Telegram",
-    "memberCount": "55,000+ members",
-    "description": "Pre-market gappers, earnings calendars, upgrade/downgrade tickers, and volume alerts.",
-    "joinUrl": "https://t.me/investing",
-    "tags": [
-      "telegram",
-      "pre-market",
-      "watchlists",
-      "movers"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "prop-firm-traders-forex-alpha-hub-telegram-28",
